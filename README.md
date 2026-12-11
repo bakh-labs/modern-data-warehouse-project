@@ -1,7 +1,9 @@
-# modern-data-warehouse-project
-In this repository, we are building modern Data Warehouse using PostgreSQL, including ETL, data modeling and analytics.
+## modern-data-warehouse-project
+## In this repository, we are building modern Data Warehouse using PostgreSQL, including ETL, data modeling and analytics.
 
-<h2 align="center">System Architecture</h2>
+The data architecture for this project follows Medallion Architecture Bronze, Silver, and Gold layers:
+
+<h2 align="center"> Architecture</h2>
 
 <p align="center">
   <img src="docs/Modern Data Warehouse Architecture.png"
