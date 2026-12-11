@@ -10,3 +10,5 @@
        alt="Architecture"
        width="900">
 </p>
+
+## 🚀 Project Requirements
