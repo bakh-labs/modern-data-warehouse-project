@@ -9,10 +9,11 @@ Script Purpose:
 ===============================================================================
 */
 
-===============================================================================
+
 /*
 CREATING CUSTOMER RELARIONSHIP MANAGEMENT(CRM) TABLES;
 */
+
 DROP TABLE IF EXISTS bronze.crm_cust_info;
 CREATE TABLE bronze.crm_cust_info(
 	cst_id INT,
@@ -47,10 +48,11 @@ CREATE TABLE bronze.crm_sales_details_info(
 	sls_price INT
 );
 
-===============================================================================
+
 /*
 CREATING ENTERPRISE RESOURCE PLANNING(ERP) TABLES;
 */
+
 DROP TABLE IF EXISTS bronze.erp_cust_az12;
 CREATE TABLE bronze.erp_cust_az12(
 cid VARCHAR(50),
@@ -71,4 +73,3 @@ cat VARCHAR(50),
 subcat VARCHAR(50),
 maintenance VARCHAR(50)
 );
-===============================================================================
